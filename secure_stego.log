@@ -1,0 +1,12 @@
+2026-06-08 15:40:25,101 | INFO | Embedding started.
+2026-06-08 15:40:27,646 | INFO | Embedding completed.
+2026-06-08 15:40:27,917 | INFO | Stego image saved.
+2026-06-08 15:40:30,965 | INFO | Generating visualization...
+2026-06-08 15:40:33,318 | INFO | Visualization saved: visualization.png
+2026-06-08 15:41:49,399 | INFO | Extraction started.
+2026-06-08 15:41:55,012 | INFO | Extraction completed.
+2026-06-08 15:48:46,635 | INFO | Embedding started.
+2026-06-08 15:48:49,253 | INFO | Embedding completed.
+2026-06-08 15:48:49,510 | INFO | Stego image saved.
+2026-06-08 15:48:51,139 | INFO | Generating payload visualization...
+2026-06-08 15:48:53,991 | INFO | Saved visualization: visualization.png
